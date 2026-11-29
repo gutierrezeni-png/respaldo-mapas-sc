@@ -1,8 +1,8 @@
 {
- "two_lm": "Sun, 29 Nov 2026 05:04:02 GMT",
+ "two_lm": "Sun, 29 Nov 2026 11:22:36 GMT",
  "zonas_v": 5,
  "zonas": [],
- "ultima_revision": "2026-11-29T01:35:58.479344",
+ "ultima_revision": "2026-11-29T10:34:57.384430",
  "resumen_actual": {
   "ciclones": {},
   "zonas": []
@@ -10,13 +10,13 @@
  "huella_imagen": {
   "nhc": [],
   "zonas": [],
-  "modelo": "1795888800"
+  "modelo": "1795932000"
  },
  "resumen_imagen": {
   "ciclones": {},
   "zonas": []
  },
- "ultima_imagen": "2026-11-29T01:35:58.479344",
+ "ultima_imagen": "2026-11-29T10:34:57.384430",
  "motivo_imagen": "cambios acumulados en 3 h: modelo",
  "pendientes": [],
  "decision": "imágenes generadas · respaldo en la nube",
@@ -56,18 +56,22 @@
   {
    "fecha": "2026-11-29T01:35:58.479344",
    "motivo": "cambios acumulados en 3 h: modelo"
+  },
+  {
+   "fecha": "2026-11-29T10:34:57.384430",
+   "motivo": "cambios acumulados en 3 h: modelo"
   }
  ],
  "imagenes_web": {
   "lluvia": {
-   "src": "lluvia.jpg?v=202611290136",
-   "fecha": "2026-11-29T01:36:02.773758"
+   "src": "lluvia.jpg?v=202611291035",
+   "fecha": "2026-11-29T10:35:02.357736"
   },
   "viento": {
-   "src": "viento.jpg?v=202611290136",
-   "fecha": "2026-11-29T01:36:02.773779"
+   "src": "viento.jpg?v=202611291035",
+   "fecha": "2026-11-29T10:35:02.357750"
   }
  },
- "ultima_publicacion": "2026-11-29T01:36:02.777597",
+ "ultima_publicacion": "2026-11-29T10:35:02.361823",
  "web_tiene_mapas": true
 }
